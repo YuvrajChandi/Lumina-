@@ -1,0 +1,7 @@
+{
+  "requestFramePermissions": [
+    "microphone"
+  ],
+  "name": "Lumina - Universal Wisdom Guide",
+  "description": "A comparative scriptural wisdom engine for spiritual guidance."
+}

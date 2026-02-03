@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Lumina - Universal Wisdom Guide</title>
+    <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>✨</text></svg>">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&family=Playfair+Display:ital,wght@0,400;0,700;1,400&family=Space+Grotesk:wght@300;500;700&display=swap" rel="stylesheet">
+    <script>
+      tailwind.config = {
+        theme: {
+          extend: {
+            fontFamily: {
+              sans: ['Plus Jakarta Sans', 'sans-serif'],
+              serif: ['Playfair Display', 'serif'],
+              display: ['Space Grotesk', 'sans-serif'],
+            },
+            colors: {
+              stone: {
+                50: '#f9f8f6',
+                100: '#f3f2ef',
+                200: '#e7e5e0',
+                300: '#d5d1c9',
+                400: '#bab3a6',
+                500: '#a39b8c',
+                600: '#8c8273',
+                700: '#756b5e',
+                800: '#4a443c',
+                900: '#3d3831',
+                950: '#23201c',
+              },
+              amber: {
+                50: '#fffbeb',
+                400: '#fbbf24',
+                500: '#f59e0b',
+                600: '#d97706',
+              },
+              teal: {
+                50: '#f0f9fa',
+                100: '#d5f0f2',
+                500: '#2dd4bf',
+                600: '#0d9488',
+                700: '#0f766e',
+              }
+            }
+          },
+        },
+      }
+    </script>
+    <style>
+      body { 
+        background-color: #f9f8f6; 
+        background-image: radial-gradient(circle at 100% 0%, rgba(217, 119, 6, 0.02) 0%, transparent 50%),
+                          radial-gradient(circle at 0% 100%, rgba(13, 148, 136, 0.01) 0%, transparent 50%);
+        color: #3d3831;
+        font-size: 13px;
+        line-height: 1.5;
+      }
+      ::-webkit-scrollbar { width: 4px; }
+      ::-webkit-scrollbar-track { background: transparent; }
+      ::-webkit-scrollbar-thumb { background: #d5d1c9; border-radius: 10px; }
+      ::-webkit-scrollbar-thumb:hover { background: #d97706; }
+      
+      .glass {
+        background: rgba(255, 255, 255, 0.75);
+        backdrop-filter: blur(8px);
+        -webkit-backdrop-filter: blur(8px);
+        border: 1px solid rgba(255, 255, 255, 0.4);
+      }
+      
+      .prose p { margin-bottom: 0.5em; line-height: 1.5; color: #4a443c; font-size: 0.9rem; }
+      .prose strong { color: #8c4b2d; font-weight: 700; }
+      .prose h1, .prose h2, .prose h3 { margin-top: 0.75em; margin-bottom: 0.4em; font-weight: 700; color: #23201c; }
+      
+      @keyframes float {
+        0%, 100% { transform: translateY(0px); }
+        50% { transform: translateY(-3px); }
+      }
+      .animate-float { animation: float 6s ease-in-out infinite; }
+      .custom-scrollbar::-webkit-scrollbar { width: 3px; }
+    </style>
+  <script type="importmap">
+{
+  "imports": {
+    "react-dom/": "https://esm.sh/react-dom@^19.2.3/",
+    "@google/genai": "https://esm.sh/@google/genai@^1.38.0",
+    "lucide-react": "https://esm.sh/lucide-react@^0.563.0",
+    "uuid": "https://esm.sh/uuid@^13.0.0",
+    "react/": "https://esm.sh/react@^19.2.3/",
+    "react": "https://esm.sh/react@^19.2.3",
+    "@supabase/supabase-js": "https://esm.sh/@supabase/supabase-js@2.39.3",
+    "marked": "https://esm.sh/marked@12.0.0"
+  }
+}
+</script>
+<link rel="stylesheet" href="/index.css">
+</head>
+  <body>
+    <div id="root"></div>
+  <script type="module" src="/index.tsx"></script>
+</body>
+</html>
