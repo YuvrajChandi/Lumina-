@@ -1,12 +1,61 @@
 # Lumina — The Universal Wisdom Guide
 
-**Lumina** is an upgraded, redesigned spiritual companion and comparative theology engine — the successor to *Noor*. Lumina's UI has been completely redesigned to present richer textual guidance. In the chat UI users receive **two distinct responses** (where applicable): an **Islamic response** and a **Hindu response** (or single-tradition responses when focused). Lumina is built for compassionate, scripturally-anchored reflection while maintaining strict guardrails and traceability.
+Lumina is an upgraded, redesigned spiritual companion and comparative theology engine — the successor to Noor. Lumina’s UI has been completely redesigned to present richer textual guidance and a more immersive experience.
+
+In the chat interface, users receive **two distinct responses**:
+- 🕌 Islamic Response  
+- 🕉️ Hindu Response  
+
+Lumina is built for compassionate, scripturally-anchored reflection with strict guardrails and transparent citations.
+<!-- **Lumina** is an upgraded, redesigned spiritual companion and comparative theology engine — the successor to *Noor*. Lumina's UI has been completely redesigned to present richer textual guidance. In the chat UI users receive **two distinct responses** (where applicable): an **Islamic response** and a **Hindu response** (or single-tradition responses when focused). Lumina is built for compassionate, scripturally-anchored reflection while maintaining strict guardrails and traceability. -->
 
 ---
 
 ## ✨ One-line summary
 
 Lumina is a scripturally grounded, Retrieval-Augmented Generation (RAG) powered conversational guide that provides parallel and focused spiritual guidance from Islamic and Hindu traditions, with mandatory citations, original-script inclusion, and strict retrieval rules.
+
+---
+# 🖼️ UI Preview
+
+## 🔐 Authentication (Login / Sign-up)
+
+Users sign in securely using email & password or Google.  
+New users can create an account using the Sign Up option.
+
+![Login](./assets/Login.png)
+
+---
+
+## 🌤️ Home UI (Inspiration + Search)
+
+The top section displays **Random Inspiration** from stored scriptures.  
+Below it, users can ask questions using the search bar or start a live talk session.
+
+![Home UI](./assets/UI.png)
+
+---
+
+## 💬 Chat Interface
+
+Lumina provides **dual responses**:
+
+- Hinduism response  
+- Islam response  
+
+Each response includes:
+- Copy Response option  
+- Read Aloud (TTS) option  
+- Verse number & chapter citation  
+- Feedback system for users  
+
+Left Sidebar includes:
+- ➕ New Session  
+- 🎛 Mode selection (Universal / Hindu / Islamic)  
+- 🕓 Recent chat logs  
+- 🚪 Sign Out option  
+
+![Chat UI](./assets/Chat.png)
 
 ---
 
@@ -112,6 +161,11 @@ Lumina/
 │   ├── gemini.ts               # AI model interface & core rule injection
 │   ├── storage.ts              # Local/session storage helpers
 │   └── supabase.ts             # Supabase client & DB helpers
+│
+├── assets/
+│   ├── login.png
+│   ├── UI.png
+│   └── chat.png
 │
 ├── App.tsx                     # App shell & routing
 ├── index.tsx                   # Application entry point
